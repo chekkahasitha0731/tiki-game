@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Tiki Topple</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🗿 Tiki Topple</h1>
+
+<div id="menu">
+    <button onclick="startSingle()">Single Player</button>
+    <button onclick="startMulti()">Multiplayer</button>
+</div>
+
+<div id="setup" class="hidden"></div>
+
+<div id="game" class="hidden">
+    <div id="stack"></div>
+    <div id="cards"></div>
+    <p id="turn"></p>
+</div>
+
+<div id="popup" class="hidden">
+    <div class="popup-content">
+        <h2 id="winnerText"></h2>
+        <button onclick="location.reload()">Restart</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
